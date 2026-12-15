@@ -579,3 +579,30 @@ footer{padding:40px 0 60px;color:var(--dim);font-size:14px}
 .client-tx .btns{margin-top:auto}
 @media (max-width:900px){.clients{grid-template-columns:1fr}}
 @media (max-width:600px){.client-tx{padding:22px 20px 24px}.client-tx h3{font-size:20px}}
+
+/* ===== VolaiVTube (inside VOL.AI) ===== */
+#vtube{scroll-margin-top:88px}
+.vt-jump{margin:18px 0 0;font-weight:700;color:var(--muted)}
+.vt-jump a{color:var(--text);text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:4px}
+.vt-hero{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:48px;align-items:center;margin-bottom:28px}
+.vt-screen{width:100%}
+.vt-screen .fr{border-radius:28px;overflow:hidden;border:1px solid var(--line2);aspect-ratio:9/16;box-shadow:0 0 0 8px rgba(224,33,138,.06),0 50px 110px -30px rgba(224,33,138,.5)}
+.vt-screen video{width:100%;height:100%;object-fit:cover;background:#120810}
+.vt-copy p{margin:0 0 16px;color:var(--muted);font-size:18px}
+.vt-copy .chips{margin-bottom:4px}
+.vt-copy .vt-lock{margin:18px 0 0;padding:14px 16px;border-radius:14px;border:1px solid var(--line2);background:rgba(255,255,255,.03);font-weight:800;color:var(--text);font-size:16.5px}
+.vt-lock a{font-weight:800;text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:4px}
+.vt-faces{margin:18px 0 0}
+.vt-faces img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line2)}
+.vt-shots{display:grid;grid-template-columns:repeat(2,minmax(0,360px));gap:18px;justify-content:center;margin-top:28px}
+.pc a.im{text-decoration:none;color:inherit}
+.pc .lnk{margin-top:14px}
+@media (max-width:900px){
+ .vt-hero{grid-template-columns:1fr;justify-items:center}
+ .vt-screen{width:min(300px,78%)}
+ .vt-copy{width:100%}
+}
+@media (max-width:600px){
+ .vt-shots{grid-template-columns:1fr}
+ .vt-screen{width:min(260px,72%)}
+}
